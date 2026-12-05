@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title">
+<title id="title">Laboratorio Proxmark3 · RFID y NFC</title>
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1b4431"/></pattern><linearGradient id="bg"><stop stop-color="#08100e"/><stop offset="1" stop-color="#123627"/></linearGradient></defs>
+<rect width="1200" height="360" rx="20" fill="url(#bg)"/><rect x="1" y="1" width="1198" height="358" rx="20" fill="url(#grid)" stroke="#326448"/>
+<g fill="none" stroke="#69ec9f" stroke-width="2"><circle cx="993" cy="180" r="44"/><circle cx="993" cy="180" r="70" opacity=".8"/><circle cx="993" cy="180" r="101" opacity=".5"/><circle cx="993" cy="180" r="132" opacity=".3"/><path d="M861 180H795l-43 43H708M1125 180h53M993 48V16M993 312v32" opacity=".7"/></g>
+<rect x="974" y="161" width="38" height="38" rx="7" fill="#69ec9f"/>
+<g font-family="Consolas,monospace"><text x="66" y="96" fill="#69ec9f" font-size="21" letter-spacing="3">RFID / NFC</text><text x="62" y="186" fill="#eafff0" font-size="64" font-weight="700">Laboratorio</text><text x="62" y="257" fill="#9cf9bd" font-size="65" font-weight="700">Proxmark3_</text><text x="67" y="310" fill="#c6e7d0" font-size="20">Iván Martínez</text></g></svg>
