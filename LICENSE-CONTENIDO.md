@@ -1,0 +1,3 @@
+# Licencia del contenido
+
+Laboratorio Proxmark3, edición Iván Martínez. El contenido didáctico original se comparte bajo [CC BY-SA 4.0 Internacional](https://creativecommons.org/licenses/by-sa/4.0/deed.es). Para reutilizarlo, acredita la edición, enlaza la licencia, indica cambios y aplica la misma licencia a las adaptaciones distribuidas. Las marcas y referencias externas conservan sus propios términos.
